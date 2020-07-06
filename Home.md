@@ -1,0 +1,82 @@
+# FilesRepoJ&L 📤📥
+
+## Descripción. 📃
+Nuestro proyecto FilesRepoJ&L está diseñado para usuarios que requieren almacenar archivos de manera remota con el fin de tenerlos en un lugar seguro y poder accesarlos cuando los necesitemos. Este software permite almacenar cualquier tipo de archivo en el servidor. Para que el servidor le de un lugar específico de almacenamiento a cada cliente es necesario que este servidor realice el registro correspondiente de cada cliente. Esto lo implementamos utilizando una base de datos MySQL y que está alojada en un servidor de la Universidad de Costa Rica. Una vez el servidor tenga los clientes registrados entonces el cliente ya puede hacer peticiones. El cliente debe iniciar con un nombre de usuario y contraseña dadas por el servidor. Seguidamente el cliente debe seleccionar el archivo a subir y el servidor se encargará de asignarle una carpeta para el debido almacenamiento. El cliente puede seguir subiendo archivos o bien solicitar al servidor determinado archivo para alguna manipulación.
+
+## Historias de usuario.🧍‍♂️
+**-Título:** Alojamientos de archivos.
+
+**-Descripción:** como usuario quiero poder almacenar archivos de manera remota para mantenerlos en un lugar más seguro.
+
+**------------------------------------------------------------------------------------------------------**
+
+**-Título:** Alojamientos de archivos.
+
+**-Descripción:** como usuario quiero poder almacenar archivos de manera remota para no cargar la memoria de mi máquina de manera excesiva.
+
+**-----------------------------------------------------------------------------------------------------**
+
+**-Título:** Recuperación de archivos.
+
+**-Descripción:** como usuario quiero poder recuperar archivos de un servidor remoto para poder visualizarlos y manipularlos.
+
+**------------------------------------------------------------------------------------------------------**
+
+**-Título:** Vistas de archivos.
+
+**-Descripción:** como usuario quiero poder visualizar mis archivos alojados en el servidor remoto para un control y verificación de los archivos existentes.
+
+**------------------------------------------------------------------------------------------------------**
+
+**-Título:** Seguridad de archivos.
+
+**-Descripción:** como usuario quiero poder tener la confianza de que mis archivos están en un lugar seguro poder accesarlos en cualquier momento sin ningún problema.
+
+**------------------------------------------------------------------------------------------------------**
+
+**-Título:** Disponibilidad.
+
+**-Descripción:** como usuario quiero poder accesar a mis archivos en cualquier momento sin ninguna distracción para utilizarlos exactamente en el momento que los necesito.
+
+**--------------------------------------------------------------------------------------------------------**
+
+## Detalles del funcionamiento de la aplicación.
+
+Lo primero que se debe realizar para el funcionamiento de la aplicación es ejecutar el servidor especificamente la clase "Server" o bien darle ejecutar al proyecto "Servidor" el  cual nos despliega la siguiente pantalla:
+
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/8C.png)
+
+Debemos indicar la ip de nuestro servidor, o bien si deseamos correrlo de manera local ya sea para pruebas o algún otro uso local ingresamos la palabra "localhost". Podemos utilizar la ventana de comandos para verificar la IP. Si utilizamos Windows podemos ver la IP mediante el comando "ipconfig".
+
+Al confirmar el medio de comunicación se muestra la pantalla siguiente:
+
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/1.png)
+
+Debemos agregar los clientes a los que le daremos almacenamiento en nuestro servidor. Por lo tanto, presionamos "Crear usuario". La misma nos despliega otra pantalla en la que registramos el cliente y seleccionamos la carpeta en donde se almacenarán los archivos de ese cliente en específico, una vez seleccionada la carpeta, el nombre y contraseña, podemos presionar el botón de registrar, para guardarlos datos. Podemos registrar los clientes que queramos. 
+
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/2.png)
+
+En el lado del Cliente, debemos ejecutar la clase "Client" o bien ejecutar todo el proyecto "Cliente" la cual nos despliega la siguiente pantalla:
+
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/7C.png)
+
+En esta debemos indicar la IP del servidor, la misma que el servidor digita en su ventana. Al pulsar "OK" se nos muestra la siguiente pantalla:
+
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/3C.png)
+
+En esta pantalla anterior debemos indicar el nombre de usuario y contraseña para validar si existe ese usuario en el servidor. Si existe se muestra la siguiente pantalla:
+
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/4C.png)
+
+En esta pantalla anterior podemos elegir si subimos un archivo al servidor o si vemos los archivos que ya hemos subido. Si elegimos "Subir archivo" nos muestra la siguiente pantalla:
+
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/5C.png)
+
+En esta pantalla elegimos el archivo que queremos subir al servidor y presionamos el botón "Subir" para que ese archivo viaje al servidor y se aloje en nuestra carpeta, debemos esperar a que se realice el envío, por lo que debemos esperar que el sistemas nos notifique, para asegurarnos que se suba correctamente.
+
+Por otra parte, si presionamos la opción de "Ver Archivos Subidos", se nos mostrará la siguiente pantalla en la que nos aparecen todos los archivos que anteriormente hemos enviado al servidor. Podemos elegir uno de ellos y darle descargar y este se nos guardará en la carpeta de nuestro proyecto cliente, debemos esperar a que el sistema nos indique que se descargo en archivo correctamente.
+
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/6C.png)
+
+
+Cabe destacar que nuestra implementación se ejecutó con localhost, pero si se desea implementar en distintas máquinas debemos indicar la IP. Podemos utilizar la ventana de comandos para verificar la IP. Si utilizamos Windows podemos ver la IP mediante el comando "ipconfig".
