@@ -40,6 +40,18 @@ Nuestro proyecto FilesRepoJ&L está diseñado para usuarios que requieren almace
 
 **--------------------------------------------------------------------------------------------------------**
 
+**-Título:** Seguridad de datos.
+
+**-Descripción:** como usuario quiero sentirme seguro de que los datos o la información que se le envie al servidor vaya encriptada, y de esta manera no ser víctima de alguna estafa.
+
+**--------------------------------------------------------------------------------------------------------**
+
+**-Título:** Tener una carpeta fija.
+
+**-Descripción:** como usuario quiero tener una carpeta fija, en la que yo pueda agregar archivos a una carpeta y este me envíe de una vez esos archivos al servidor, ya que por tema de tiempo me es más sencillo de esta manera, y así no tener que estar accediendo a la plataforma para enviar mis archivos.
+
+**--------------------------------------------------------------------------------------------------------**
+
 ## Detalles del funcionamiento de la aplicación.
 
 Lo primero que se debe realizar para el funcionamiento de la aplicación es ejecutar el servidor especificamente la clase "Server" o bien darle ejecutar al proyecto "Servidor" el  cual nos despliega la siguiente pantalla:
