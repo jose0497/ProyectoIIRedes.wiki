@@ -52,6 +52,12 @@ Nuestro proyecto FilesRepoJ&L está diseñado para usuarios que requieren almace
 
 **--------------------------------------------------------------------------------------------------------**
 
+**-Título:** Tener una carpeta fija y eliminar archivos.
+
+**-Descripción:** como usuario quiero además de poder tener una carpeta fija y subir mis archivos, deseeo poder quitar archivos de ella y que de una vez se me borren en el servidor, de esta manera ahorrarme tiempo.
+
+**--------------------------------------------------------------------------------------------------------**
+
 ## Detalles del funcionamiento de la aplicación.
 
 Lo primero que se debe realizar para el funcionamiento de la aplicación es ejecutar el servidor especificamente la clase "Server" o bien darle ejecutar al proyecto "Servidor" el  cual nos despliega la siguiente pantalla:
