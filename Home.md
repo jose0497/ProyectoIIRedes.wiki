@@ -84,7 +84,7 @@ En esta debemos indicar la IP del servidor, la misma que el servidor digita en s
 
 En esta pantalla anterior debemos indicar el nombre de usuario y contraseña para validar si existe ese usuario en el servidor. Si existe se muestra la siguiente pantalla:
 
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/4C.png)
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/menu.png)
 
 En esta pantalla anterior podemos elegir si subimos un archivo al servidor o si vemos los archivos que ya hemos subido. Si elegimos "Subir archivo" nos muestra la siguiente pantalla:
 
