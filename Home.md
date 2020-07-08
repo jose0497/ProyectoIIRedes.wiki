@@ -59,6 +59,9 @@ Por otra parte se implementó una carpeta fija al cliente en donde a este se le 
 **-Descripción:** como usuario quiero además de poder tener una carpeta fija y subir mis archivos, deseeo poder quitar archivos de ella y que de una vez se me borren en el servidor, de esta manera ahorrarme tiempo.
 
 **--------------------------------------------------------------------------------------------------------**
+## Esquema de base de Datos
+
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/esquema.png)
 
 ## Detalles del funcionamiento de la aplicación.
 
